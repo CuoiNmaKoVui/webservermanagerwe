@@ -13,9 +13,11 @@ Khuyến nghị chỉ đưa riêng thư mục `WebServerManager/` lên GitHub đ
 
 Tạo một **Web Service** với cấu hình:
 
-- **Root Directory**: `WebServerManager/backend`
+- **Root Directory**: `backend`
 - **Build Command**: `npm run render-build`
 - **Start Command**: `npm start`
+
+> Lưu ý: repository GitHub hiện của bạn đã lấy **thư mục `WebServerManager/` làm root**, nên trên Render chỉ điền `backend`, không điền `WebServerManager/backend`.
 
 ## 3. Environment Variables cần thiết
 
