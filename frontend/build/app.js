@@ -33,84 +33,129 @@
       icon: 'fa-futbol',
       image:
         'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80',
-      description: 'Control the pitch with precision boots, elite match balls, and training staples.',
+      description: 'Làm chủ sân cỏ với giày bóng đá chính xác, bóng thi đấu cao cấp và phụ kiện tập luyện thiết yếu.',
     },
     {
       name: 'Basketball',
       icon: 'fa-basketball',
       image:
         'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80',
-      description: 'Court-ready footwear, statement apparel, and pro-level game accessories.',
+      description: 'Giày lên sân, trang phục nổi bật và phụ kiện thi đấu chuẩn chuyên nghiệp.',
     },
     {
       name: 'Running',
       icon: 'fa-person-running',
       image:
         'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80',
-      description: 'Lightweight silhouettes and smart layering built for every pace and distance.',
+      description: 'Thiết kế nhẹ, linh hoạt và tối ưu cho mọi tốc độ lẫn mọi cự ly chạy.',
     },
     {
       name: 'Gym',
       icon: 'fa-dumbbell',
       image:
         'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80',
-      description: 'Engineered training pieces for strength, mobility, and high-performance sessions.',
+      description: 'Trang bị tập luyện dành cho sức mạnh, độ linh hoạt và các buổi tập cường độ cao.',
     },
     {
       name: 'Outdoor',
       icon: 'fa-mountain-sun',
       image:
         'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80',
-      description: 'Weather-ready outerwear, trail shoes, and gear for every adventure beyond the city.',
+      description: 'Áo khoác chống thời tiết, giày địa hình và trang bị sẵn sàng cho mọi chuyến đi ngoài trời.',
     },
   ];
 
   const spotlightCards = [
     {
-      label: 'Curated performance',
-      title: 'Designed for athletes, styled for everyday life.',
+      label: 'Hiệu năng tuyển chọn',
+      title: 'Thiết kế cho vận động viên, phù hợp cho cả đời sống hằng ngày.',
       copy:
-        'Discover premium selections inspired by the design language of Nike, Adidas, Puma, and Decathlon.',
-      points: ['Fast worldwide shipping', '30-day easy returns', 'Exclusive drops every Friday'],
+        'Khám phá bộ sưu tập cao cấp lấy cảm hứng từ ngôn ngữ thiết kế của Nike, Adidas, Puma và Decathlon.',
+      points: ['Giao hàng nhanh toàn cầu', 'Đổi trả dễ dàng trong 30 ngày', 'Bộ sưu tập mới mỗi thứ Sáu'],
     },
     {
-      label: 'Member rewards',
-      title: 'Unlock perks with every purchase.',
+      label: 'Quyền lợi thành viên',
+      title: 'Mở khóa ưu đãi trong mỗi đơn hàng.',
       copy:
-        'Earn reward points, early-access invites, and personalized bundles tailored to your sport profile.',
-      points: ['Tiered loyalty benefits', 'Birthday discount drops', 'Private seasonal collections'],
+        'Tích điểm thưởng, nhận quyền truy cập sớm và gói mua sắm cá nhân hóa theo hồ sơ thể thao của bạn.',
+      points: ['Ưu đãi thành viên theo hạng', 'Mã giảm giá sinh nhật', 'Bộ sưu tập theo mùa dành riêng'],
     },
     {
-      label: 'Storefront operations',
-      title: 'Built-in admin workflows ready for demos.',
+      label: 'Vận hành cửa hàng',
+      title: 'Luồng quản trị tích hợp, sẵn sàng cho demo.',
       copy:
-        'Manage products, users, and order analytics from a polished admin cockpit designed for presentations.',
-      points: ['Product CRUD flows', 'Order management UI', 'Revenue and user analytics cards'],
+        'Quản lý sản phẩm, người dùng và phân tích đơn hàng từ giao diện quản trị chỉn chu dành cho thuyết trình.',
+      points: ['Luồng CRUD sản phẩm', 'UI quản lý đơn hàng', 'Thẻ thống kê doanh thu và người dùng'],
     },
   ];
 
   const infoCards = [
     {
       icon: 'fa-truck-fast',
-      title: 'Fast delivery',
-      copy: 'Same-day dispatch for selected metro areas and tracked global shipping on every order.',
+      title: 'Giao hàng nhanh',
+      copy: 'Giao trong ngày tại một số khu vực và theo dõi vận chuyển toàn cầu cho mọi đơn hàng.',
     },
     {
       icon: 'fa-shield-heart',
-      title: 'Premium guarantee',
-      copy: 'Authentic sportswear sourced from trusted brands and protected by a premium quality promise.',
+      title: 'Cam kết chất lượng',
+      copy: 'Đồ thể thao chính hãng từ các thương hiệu uy tín cùng cam kết chất lượng cao cấp.',
     },
     {
       icon: 'fa-headset',
-      title: 'Athlete support',
-      copy: 'Get sizing, bundle, and equipment guidance from a dedicated support team 7 days a week.',
+      title: 'Hỗ trợ tận tâm',
+      copy: 'Nhận tư vấn về kích cỡ, combo và thiết bị từ đội ngũ hỗ trợ 7 ngày mỗi tuần.',
     },
   ];
+
+  const CATEGORY_LABELS = {
+    All: 'Tất cả',
+    Football: 'Bóng đá',
+    Basketball: 'Bóng rổ',
+    Running: 'Chạy bộ',
+    Gym: 'Gym',
+    Outdoor: 'Ngoài trời',
+  };
+
+  const ROLE_LABELS = {
+    admin: 'Quản trị viên',
+    customer: 'Khách hàng',
+  };
+
+  const STATUS_LABELS = {
+    Paid: 'Đã thanh toán',
+    Fulfilled: 'Đã hoàn tất',
+  };
+
+  const BADGE_LABELS = {
+    SALE: 'GIẢM GIÁ',
+    NEW: 'MỚI',
+    Pro: 'PRO',
+    Hot: 'Nổi bật',
+    COURT: 'SÂN ĐẤU',
+    BEST: 'TỐT NHẤT',
+    "Runner's Pick": 'Gợi ý cho runner',
+    Elite: 'Cao cấp',
+    Speed: 'Tốc độ',
+    Power: 'Sức mạnh',
+    Bestseller: 'Bán chạy',
+    Carry: 'Tiện dụng',
+    Lift: 'Nâng tạ',
+    Trail: 'Đường mòn',
+    Adventure: 'Phiêu lưu',
+    Premium: 'Cao cấp',
+  };
+
+  const API_STATUS_LABELS = {
+    'Checking service health...': 'Đang kiểm tra trạng thái dịch vụ...',
+    'Store API online': 'API cửa hàng đang hoạt động',
+    'API offline mode': 'API đang ở chế độ ngoại tuyến',
+    'Store loaded with local fallback': 'Đã tải cửa hàng với dữ liệu dự phòng cục bộ',
+  };
 
   const state = {
     initialized: false,
     loading: true,
-    apiStatus: 'Checking service health...',
+    apiStatus: 'Đang kiểm tra trạng thái dịch vụ...',
     products: [],
     cart: loadFromStorage(STORAGE_KEYS.cart, []),
     wishlist: loadFromStorage(STORAGE_KEYS.wishlist, []),
@@ -159,11 +204,31 @@
   }
 
   function formatCurrency(value) {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('vi-VN', {
       style: 'currency',
       currency: 'USD',
       maximumFractionDigits: 2,
     }).format(value || 0);
+  }
+
+  function translateCategory(value) {
+    return CATEGORY_LABELS[value] || value;
+  }
+
+  function translateRole(value) {
+    return ROLE_LABELS[value] || value;
+  }
+
+  function translateStatus(value) {
+    return STATUS_LABELS[value] || value;
+  }
+
+  function translateBadge(value) {
+    return BADGE_LABELS[value] || value;
+  }
+
+  function translateApiStatus(value) {
+    return API_STATUS_LABELS[value] || value;
   }
 
   function generateId(list) {
@@ -279,12 +344,12 @@
     if (/[^A-Za-z0-9]/.test(password)) score += 1;
 
     if (score <= 2) {
-      return { valid: false, width: '35%', label: 'Weak password', color: '#fb7185' };
+      return { valid: false, width: '35%', label: 'Mật khẩu yếu', color: '#fb7185' };
     }
     if (score === 3 || score === 4) {
-      return { valid: true, width: '70%', label: 'Strong enough', color: '#f59e0b' };
+      return { valid: true, width: '70%', label: 'Đủ mạnh', color: '#f59e0b' };
     }
-    return { valid: true, width: '100%', label: 'Excellent password', color: '#00ef8a' };
+    return { valid: true, width: '100%', label: 'Mật khẩu rất mạnh', color: '#00ef8a' };
   }
 
   function ensureSampleOrders() {
@@ -351,7 +416,7 @@
       state.cart.push({ id: productId, quantity: 1 });
     }
     saveToStorage(STORAGE_KEYS.cart, state.cart);
-    addToast('Added to cart.', 'success');
+    addToast('Đã thêm vào giỏ hàng.', 'success');
   }
 
   function updateCartQuantity(productId, delta) {
@@ -368,16 +433,16 @@
   function removeCartItem(productId) {
     state.cart = state.cart.filter((item) => item.id !== productId);
     saveToStorage(STORAGE_KEYS.cart, state.cart);
-    addToast('Item removed from cart.', 'warning');
+    addToast('Đã xóa sản phẩm khỏi giỏ hàng.', 'warning');
   }
 
   function toggleWishlist(productId) {
     if (state.wishlist.includes(productId)) {
       state.wishlist = state.wishlist.filter((item) => item !== productId);
-      addToast('Removed from wishlist.', 'warning');
+      addToast('Đã xóa khỏi danh sách yêu thích.', 'warning');
     } else {
       state.wishlist = [...state.wishlist, productId];
-      addToast('Saved to wishlist.', 'info');
+      addToast('Đã lưu vào danh sách yêu thích.', 'info');
     }
     saveToStorage(STORAGE_KEYS.wishlist, state.wishlist);
   }
@@ -405,14 +470,14 @@
 
   function handleCheckout() {
     if (!state.cart.length) {
-      addToast('Your cart is empty.', 'warning');
+      addToast('Giỏ hàng của bạn đang trống.', 'warning');
       return;
     }
 
     if (!state.currentUser) {
       state.ui.authOpen = true;
       state.ui.authView = 'login';
-      addToast('Please sign in to complete checkout.', 'info');
+      addToast('Vui lòng đăng nhập để hoàn tất thanh toán.', 'info');
       return;
     }
 
@@ -430,7 +495,7 @@
     saveToStorage(STORAGE_KEYS.orders, state.orders);
     saveToStorage(STORAGE_KEYS.cart, state.cart);
     state.ui.cartOpen = false;
-    addToast('Checkout complete. Order saved!', 'success');
+    addToast('Thanh toán thành công. Đơn hàng đã được lưu!', 'success');
   }
 
   function handleLogin(form) {
@@ -439,20 +504,20 @@
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!emailRegex.test(email)) {
-      addToast('Please enter a valid email address.', 'danger');
+      addToast('Vui lòng nhập địa chỉ email hợp lệ.', 'danger');
       return;
     }
 
     const user = state.users.find((item) => item.email.toLowerCase() === email && item.password === password);
     if (!user) {
-      addToast('Invalid email or password.', 'danger');
+      addToast('Email hoặc mật khẩu không đúng.', 'danger');
       return;
     }
 
     state.currentUser = user;
     saveToStorage(STORAGE_KEYS.currentUser, user);
     state.ui.authOpen = false;
-    addToast(`Welcome back, ${user.name.split(' ')[0]}!`, 'success');
+    addToast(`Chào mừng quay lại, ${user.name.split(' ')[0]}!`, 'success');
   }
 
   function handleRegister(form) {
@@ -464,27 +529,27 @@
     const strength = getPasswordStrength(password);
 
     if (!name) {
-      addToast('Please enter your full name.', 'danger');
+      addToast('Vui lòng nhập họ và tên.', 'danger');
       return;
     }
 
     if (!emailRegex.test(email)) {
-      addToast('Please enter a valid email address.', 'danger');
+      addToast('Vui lòng nhập địa chỉ email hợp lệ.', 'danger');
       return;
     }
 
     if (!strength.valid) {
-      addToast('Password must be stronger.', 'danger');
+      addToast('Mật khẩu cần mạnh hơn.', 'danger');
       return;
     }
 
     if (password !== confirmPassword) {
-      addToast('Password confirmation does not match.', 'danger');
+      addToast('Mật khẩu xác nhận không khớp.', 'danger');
       return;
     }
 
     if (state.users.some((item) => item.email.toLowerCase() === email)) {
-      addToast('This email is already registered.', 'warning');
+      addToast('Email này đã được đăng ký.', 'warning');
       return;
     }
 
@@ -502,17 +567,17 @@
     saveToStorage(STORAGE_KEYS.users, state.users);
     saveToStorage(STORAGE_KEYS.currentUser, user);
     state.ui.authOpen = false;
-    addToast('Account created successfully.', 'success');
+    addToast('Tạo tài khoản thành công.', 'success');
   }
 
   function handleForgotPassword(form) {
     const email = String(form.get('email') || '').trim().toLowerCase();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
-      addToast('Please enter a valid email address.', 'danger');
+      addToast('Vui lòng nhập địa chỉ email hợp lệ.', 'danger');
       return;
     }
-    addToast(`Password reset instructions sent to ${email}.`, 'info');
+    addToast(`Hướng dẫn đặt lại mật khẩu đã được gửi tới ${email}.`, 'info');
     state.ui.authView = 'login';
     renderApp();
   }
@@ -521,10 +586,10 @@
     const email = String(form.get('newsletterEmail') || '').trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
-      addToast('Enter a valid email for the newsletter.', 'danger');
+      addToast('Vui lòng nhập email hợp lệ để đăng ký bản tin.', 'danger');
       return;
     }
-    addToast('Subscribed successfully to SPORTX updates.', 'success');
+    addToast('Đăng ký nhận tin SPORTX thành công.', 'success');
     form.reset();
   }
 
@@ -545,17 +610,17 @@
     };
 
     if (!payload.name || !payload.category || !payload.brand || !payload.image) {
-      addToast('Please complete all required product fields.', 'danger');
+      addToast('Vui lòng điền đầy đủ các trường sản phẩm bắt buộc.', 'danger');
       return;
     }
 
     const existingIndex = state.products.findIndex((item) => item.id === payload.id);
     if (existingIndex >= 0) {
       state.products[existingIndex] = payload;
-      addToast('Product updated successfully.', 'success');
+      addToast('Cập nhật sản phẩm thành công.', 'success');
     } else {
       state.products.unshift(payload);
-      addToast('Product added successfully.', 'success');
+      addToast('Thêm sản phẩm thành công.', 'success');
     }
 
     state.ui.editingProductId = null;
@@ -564,14 +629,14 @@
   }
 
   function deleteProduct(productId) {
-    if (!window.confirm('Delete this product from the catalog?')) return;
+    if (!window.confirm('Bạn có chắc muốn xóa sản phẩm này khỏi danh mục?')) return;
     state.products = state.products.filter((item) => item.id !== productId);
     state.cart = state.cart.filter((item) => item.id !== productId);
     state.wishlist = state.wishlist.filter((item) => item !== productId);
     saveToStorage(STORAGE_KEYS.products, state.products);
     saveToStorage(STORAGE_KEYS.cart, state.cart);
     saveToStorage(STORAGE_KEYS.wishlist, state.wishlist);
-    addToast('Product deleted.', 'warning');
+    addToast('Đã xóa sản phẩm.', 'warning');
   }
 
   function getEditingProduct() {
@@ -582,15 +647,15 @@
     return `
       <div class="top-status-bar">
         <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
-          <div class="status-copy">Premium sports gear. Live storefront. Cart, auth, and admin workflows ready.</div>
-          <div class="status-pill"><span class="status-dot"></span>${escapeHtml(state.apiStatus)}</div>
+          <div class="status-copy">Thiết bị thể thao cao cấp. Cửa hàng trực tuyến, giỏ hàng, xác thực và quản trị đã sẵn sàng.</div>
+          <div class="status-pill"><span class="status-dot"></span>${escapeHtml(translateApiStatus(state.apiStatus))}</div>
         </div>
       </div>
     `;
   }
 
   function renderHeader() {
-    const accountLabel = state.currentUser ? state.currentUser.name.split(' ')[0] : 'Account';
+    const accountLabel = state.currentUser ? state.currentUser.name.split(' ')[0] : 'Tài khoản';
     return `
       <header class="sportx-navbar">
         <div class="container">
@@ -602,22 +667,22 @@
 
             <div class="collapse navbar-collapse mt-3 mt-xl-0" id="sportxNav">
               <ul class="navbar-nav mx-auto mb-3 mb-xl-0">
-                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
-                <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
-                <li class="nav-item"><a class="nav-link" href="#new-arrivals">New Arrivals</a></li>
-                <li class="nav-item"><a class="nav-link" href="#sale">Sale</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#products">Sản phẩm</a></li>
+                <li class="nav-item"><a class="nav-link" href="#categories">Danh mục</a></li>
+                <li class="nav-item"><a class="nav-link" href="#new-arrivals">Hàng mới về</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sale">Khuyến mãi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
               </ul>
 
               <div class="d-flex flex-column flex-xl-row align-items-stretch align-items-xl-center gap-3">
                 <div class="search-wrap">
                   <div class="input-group search-glass">
                     <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-                    <input id="headerSearch" class="form-control" type="search" placeholder="Search premium gear" value="${escapeHtml(state.filters.search)}" />
+                    <input id="headerSearch" class="form-control" type="search" placeholder="Tìm kiếm sản phẩm thể thao" value="${escapeHtml(state.filters.search)}" />
                   </div>
                 </div>
-                <button class="icon-action" data-action="open-cart" aria-label="Open cart">
+                <button class="icon-action" data-action="open-cart" aria-label="Mở giỏ hàng">
                   <i class="fa-solid fa-bag-shopping"></i>
                   <span class="icon-badge">${getCartCount()}</span>
                 </button>
@@ -639,29 +704,29 @@
         <div class="container">
           <div class="hero-banner">
             <div class="hero-copy">
-              <div class="eyebrow"><i class="fa-solid fa-bolt"></i> performance-led storefront</div>
-              <h1 class="hero-title">Train Hard.<br />Play Hard.</h1>
+              <div class="eyebrow"><i class="fa-solid fa-bolt"></i> cửa hàng thể thao hiệu năng</div>
+              <h1 class="hero-title">Tập Hết Mình.<br />Bứt Phá Hết Sức.</h1>
               <p class="hero-description">
-                Explore elite sportswear, premium footwear, and high-performance accessories tailored for football, basketball, running, gym, and outdoor lifestyles.
+                Khám phá trang phục thể thao cao cấp, giày chuyên dụng và phụ kiện hiệu năng dành cho bóng đá, bóng rổ, chạy bộ, gym và hoạt động ngoài trời.
               </p>
               <div class="hero-actions">
-                <button class="btn btn-accent" data-action="scroll-section" data-target="products">Shop Now</button>
-                <button class="btn btn-outline-soft" data-action="open-auth" data-view="register">Join Membership</button>
+                <button class="btn btn-accent" data-action="scroll-section" data-target="products">Mua ngay</button>
+                <button class="btn btn-outline-soft" data-action="open-auth" data-view="register">Tham gia thành viên</button>
               </div>
               <div class="hero-metrics">
-                <div class="metric-card"><h3>${state.products.length}+</h3><p>Premium products</p></div>
-                <div class="metric-card"><h3>${getUniqueBrands().length - 1}</h3><p>Curated brands</p></div>
-                <div class="metric-card"><h3>${state.orders.length}+</h3><p>Orders managed</p></div>
+                <div class="metric-card"><h3>${state.products.length}+</h3><p>Sản phẩm cao cấp</p></div>
+                <div class="metric-card"><h3>${getUniqueBrands().length - 1}</h3><p>Thương hiệu chọn lọc</p></div>
+                <div class="metric-card"><h3>${state.orders.length}+</h3><p>Đơn hàng đã quản lý</p></div>
               </div>
             </div>
             <div class="glass-panel floating-promo">
-              <div class="promo-badge"><i class="fa-solid fa-fire"></i> New drop this week</div>
-              <h4>Premium athlete packs with 20% off bundles.</h4>
-              <p>Build your full training kit in one place with fast checkout, wishlist saving, and mobile-first browsing.</p>
+              <div class="promo-badge"><i class="fa-solid fa-fire"></i> Bộ sưu tập mới tuần này</div>
+              <h4>Combo vận động viên cao cấp giảm đến 20%.</h4>
+              <p>Hoàn thiện bộ trang bị tập luyện tại một nơi với thanh toán nhanh, lưu yêu thích và trải nghiệm tối ưu trên di động.</p>
               <div class="benefit-list">
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Curated bestsellers across 5 categories</div>
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Persistent cart and wishlist with localStorage</div>
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Demo-ready login, register, and admin workflows</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Sản phẩm bán chạy tuyển chọn từ 5 danh mục</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Giỏ hàng và yêu thích được lưu bằng localStorage</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Luồng đăng nhập, đăng ký và quản trị sẵn sàng cho demo</div>
               </div>
             </div>
           </div>
@@ -675,9 +740,9 @@
       <section id="categories" class="section-space">
         <div class="container">
           <div class="section-heading">
-            <div class="eyebrow"><i class="fa-solid fa-layer-group"></i> Featured categories</div>
-            <h2 class="section-title">Built for every arena.</h2>
-            <p class="section-description">Move from match-day intensity to recovery mode with category experiences inspired by premium global sports brands.</p>
+            <div class="eyebrow"><i class="fa-solid fa-layer-group"></i> Danh mục nổi bật</div>
+            <h2 class="section-title">Sẵn sàng cho mọi sân chơi.</h2>
+            <p class="section-description">Từ cường độ ngày thi đấu đến giai đoạn hồi phục, hãy chọn đúng danh mục lấy cảm hứng từ các thương hiệu thể thao toàn cầu.</p>
           </div>
           <div class="row g-4">
             ${categoryShowcase
@@ -688,9 +753,9 @@
                       <img src="${item.image}" alt="${escapeHtml(item.name)}" />
                       <div class="category-card__content">
                         <div class="category-icon"><i class="fa-solid ${item.icon}"></i></div>
-                        <h3>${escapeHtml(item.name)}</h3>
+                        <h3>${escapeHtml(translateCategory(item.name))}</h3>
                         <p>${escapeHtml(item.description)}</p>
-                        <button class="btn btn-link p-0 link-arrow" data-action="quick-category" data-category="${escapeHtml(item.name)}">Explore now <i class="fa-solid fa-arrow-right"></i></button>
+                        <button class="btn btn-link p-0 link-arrow" data-action="quick-category" data-category="${escapeHtml(item.name)}">Khám phá ngay <i class="fa-solid fa-arrow-right"></i></button>
                       </div>
                     </article>
                   </div>
@@ -739,24 +804,24 @@
         <article class="product-card">
           <div class="product-media">
             <img src="${product.image}" alt="${escapeHtml(product.name)}" />
-            <span class="product-badge">${escapeHtml(product.badge)}</span>
-            <button class="wishlist-pill ${wishlisted ? 'active' : ''}" data-action="toggle-wishlist" data-id="${product.id}" aria-label="Wishlist">
+            <span class="product-badge">${escapeHtml(translateBadge(product.badge))}</span>
+            <button class="wishlist-pill ${wishlisted ? 'active' : ''}" data-action="toggle-wishlist" data-id="${product.id}" aria-label="Yêu thích">
               <i class="${wishlisted ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
             </button>
           </div>
           <div class="product-body">
-            <div class="product-category"><span>${escapeHtml(product.category)}</span><span>•</span><span>${escapeHtml(product.brand)}</span></div>
+            <div class="product-category"><span>${escapeHtml(translateCategory(product.category))}</span><span>•</span><span>${escapeHtml(product.brand)}</span></div>
             <h3>${escapeHtml(product.name)}</h3>
             <div class="rating-row">
               <div class="rating-stars">${getRatingStars(product.rating)}</div>
-              <span>${product.rating.toFixed(1)} • ${product.reviews} reviews</span>
+              <span>${product.rating.toFixed(1)} • ${product.reviews} đánh giá</span>
             </div>
             <div class="product-price">
               <span class="price-current">${formatCurrency(product.price)}</span>
               <span class="price-old">${formatCurrency(product.originalPrice)}</span>
             </div>
             <div class="product-actions">
-              <button class="btn btn-accent flex-grow-1" data-action="add-to-cart" data-id="${product.id}">Add To Cart</button>
+              <button class="btn btn-accent flex-grow-1" data-action="add-to-cart" data-id="${product.id}">Thêm vào giỏ</button>
               <button class="mini-icon-btn" data-action="toggle-wishlist" data-id="${product.id}"><i class="fa-regular fa-bookmark"></i></button>
             </div>
           </div>
@@ -771,56 +836,56 @@
       <section id="products" class="section-space pt-0">
         <div class="container">
           <div class="section-heading">
-            <div class="eyebrow"><i class="fa-solid fa-star"></i> Featured products</div>
-            <h2 class="section-title">Performance picks, styled to convert.</h2>
-            <p class="section-description">Use modern commerce controls to search, filter, sort, wishlist, and build your cart — all persisted locally for a polished demo flow.</p>
+            <div class="eyebrow"><i class="fa-solid fa-star"></i> Sản phẩm nổi bật</div>
+            <h2 class="section-title">Lựa chọn hiệu năng, tối ưu trải nghiệm mua sắm.</h2>
+            <p class="section-description">Tìm kiếm, lọc, sắp xếp, lưu yêu thích và xây dựng giỏ hàng với trải nghiệm thương mại hiện đại, dữ liệu được lưu cục bộ cho bản demo mượt mà.</p>
           </div>
 
           <div class="glass-panel filters-shell">
             <div class="row g-3">
               <div class="col-12 col-md-6 col-lg-3">
-                <label for="categoryFilter">Category</label>
+                <label for="categoryFilter">Danh mục</label>
                 <select id="categoryFilter" class="sportx-select" data-filter="category">
                   ${getUniqueCategories()
-                    .map((category) => `<option value="${escapeHtml(category)}" ${state.filters.category === category ? 'selected' : ''}>${escapeHtml(category)}</option>`)
+                    .map((category) => `<option value="${escapeHtml(category)}" ${state.filters.category === category ? 'selected' : ''}>${escapeHtml(translateCategory(category))}</option>`)
                     .join('')}
                 </select>
               </div>
               <div class="col-12 col-md-6 col-lg-3">
-                <label for="brandFilter">Brand</label>
+                <label for="brandFilter">Thương hiệu</label>
                 <select id="brandFilter" class="sportx-select" data-filter="brand">
                   ${getUniqueBrands()
-                    .map((brand) => `<option value="${escapeHtml(brand)}" ${state.filters.brand === brand ? 'selected' : ''}>${escapeHtml(brand)}</option>`)
+                    .map((brand) => `<option value="${escapeHtml(brand)}" ${state.filters.brand === brand ? 'selected' : ''}>${state.filters.brand === brand ? escapeHtml(brand) : escapeHtml(brand)}</option>`)
                     .join('')}
                 </select>
               </div>
               <div class="col-12 col-md-6 col-lg-2">
-                <label for="priceFilter">Price Range</label>
+                <label for="priceFilter">Khoảng giá</label>
                 <select id="priceFilter" class="sportx-select" data-filter="price">
-                  <option value="All" ${state.filters.price === 'All' ? 'selected' : ''}>All</option>
-                  <option value="under-75" ${state.filters.price === 'under-75' ? 'selected' : ''}>Under $75</option>
-                  <option value="75-150" ${state.filters.price === '75-150' ? 'selected' : ''}>$75 - $150</option>
-                  <option value="150-220" ${state.filters.price === '150-220' ? 'selected' : ''}>$150 - $220</option>
-                  <option value="220-plus" ${state.filters.price === '220-plus' ? 'selected' : ''}>$220+</option>
+                  <option value="All" ${state.filters.price === 'All' ? 'selected' : ''}>Tất cả</option>
+                  <option value="under-75" ${state.filters.price === 'under-75' ? 'selected' : ''}>Dưới 75 USD</option>
+                  <option value="75-150" ${state.filters.price === '75-150' ? 'selected' : ''}>75 - 150 USD</option>
+                  <option value="150-220" ${state.filters.price === '150-220' ? 'selected' : ''}>150 - 220 USD</option>
+                  <option value="220-plus" ${state.filters.price === '220-plus' ? 'selected' : ''}>Trên 220 USD</option>
                 </select>
               </div>
               <div class="col-12 col-md-6 col-lg-2">
-                <label for="ratingFilter">Rating</label>
+                <label for="ratingFilter">Đánh giá</label>
                 <select id="ratingFilter" class="sportx-select" data-filter="rating">
-                  <option value="All" ${state.filters.rating === 'All' ? 'selected' : ''}>All</option>
+                  <option value="All" ${state.filters.rating === 'All' ? 'selected' : ''}>Tất cả</option>
                   <option value="4" ${state.filters.rating === '4' ? 'selected' : ''}>4.0+</option>
                   <option value="4.5" ${state.filters.rating === '4.5' ? 'selected' : ''}>4.5+</option>
                   <option value="4.8" ${state.filters.rating === '4.8' ? 'selected' : ''}>4.8+</option>
                 </select>
               </div>
               <div class="col-12 col-lg-2">
-                <label for="sortFilter">Sort By</label>
+                <label for="sortFilter">Sắp xếp theo</label>
                 <select id="sortFilter" class="sportx-select" data-filter="sort">
-                  <option value="featured" ${state.filters.sort === 'featured' ? 'selected' : ''}>Featured</option>
-                  <option value="newest" ${state.filters.sort === 'newest' ? 'selected' : ''}>Newest</option>
-                  <option value="price-low" ${state.filters.sort === 'price-low' ? 'selected' : ''}>Price: Low</option>
-                  <option value="price-high" ${state.filters.sort === 'price-high' ? 'selected' : ''}>Price: High</option>
-                  <option value="rating" ${state.filters.sort === 'rating' ? 'selected' : ''}>Rating</option>
+                  <option value="featured" ${state.filters.sort === 'featured' ? 'selected' : ''}>Nổi bật</option>
+                  <option value="newest" ${state.filters.sort === 'newest' ? 'selected' : ''}>Mới nhất</option>
+                  <option value="price-low" ${state.filters.sort === 'price-low' ? 'selected' : ''}>Giá: thấp đến cao</option>
+                  <option value="price-high" ${state.filters.sort === 'price-high' ? 'selected' : ''}>Giá: cao đến thấp</option>
+                  <option value="rating" ${state.filters.sort === 'rating' ? 'selected' : ''}>Đánh giá</option>
                 </select>
               </div>
             </div>
@@ -828,19 +893,19 @@
               ${categoryShowcase
                 .map(
                   (item) => `
-                    <button class="filter-chip ${state.filters.category === item.name ? 'active' : ''}" data-action="quick-category" data-category="${escapeHtml(item.name)}">${escapeHtml(item.name)}</button>
+                    <button class="filter-chip ${state.filters.category === item.name ? 'active' : ''}" data-action="quick-category" data-category="${escapeHtml(item.name)}">${escapeHtml(translateCategory(item.name))}</button>
                   `
                 )
                 .join('')}
-              <button class="filter-chip" data-action="clear-filters">Reset Filters</button>
+              <button class="filter-chip" data-action="clear-filters">Đặt lại bộ lọc</button>
             </div>
           </div>
 
           <div class="products-meta-bar">
             <div>
-              <strong>${filteredProducts.length}</strong> products matched your filters.
+              <strong>${filteredProducts.length}</strong> sản phẩm phù hợp với bộ lọc của bạn.
             </div>
-            <div class="product-meta">Wishlist saved: ${state.wishlist.length} items</div>
+            <div class="product-meta">Yêu thích đã lưu: ${state.wishlist.length} sản phẩm</div>
           </div>
 
           <div class="row g-4">
@@ -849,9 +914,9 @@
               : `
                 <div class="col-12">
                   <div class="empty-state">
-                    <h3>No products found</h3>
-                    <p>Try another category, brand, or price combination to discover more premium sports gear.</p>
-                    <button class="btn btn-outline-soft mt-3" data-action="clear-filters">Reset Filters</button>
+                    <h3>Không tìm thấy sản phẩm</h3>
+                    <p>Hãy thử danh mục, thương hiệu hoặc mức giá khác để khám phá thêm nhiều sản phẩm thể thao cao cấp.</p>
+                    <button class="btn btn-outline-soft mt-3" data-action="clear-filters">Đặt lại bộ lọc</button>
                   </div>
                 </div>
               `}
@@ -868,20 +933,20 @@
           <div id="sale" class="sale-banner mb-5">
             <div class="row align-items-center g-4">
               <div class="col-lg-8">
-                <div class="eyebrow"><i class="fa-solid fa-bolt-lightning"></i> Seasonal sale</div>
-                <h3>Premium kits. Lower prices. Zero compromise.</h3>
-                <p>Build full match-day and training setups with exclusive markdowns across performance footwear, apparel, and accessories.</p>
+                <div class="eyebrow"><i class="fa-solid fa-bolt-lightning"></i> Khuyến mãi theo mùa</div>
+                <h3>Trọn bộ cao cấp. Giá tốt hơn. Không thỏa hiệp.</h3>
+                <p>Hoàn thiện bộ thi đấu và tập luyện với ưu đãi độc quyền cho giày, trang phục và phụ kiện hiệu năng.</p>
               </div>
               <div class="col-lg-4 text-lg-end">
-                <button class="btn btn-accent" data-action="scroll-section" data-target="products">Browse Deals</button>
+                <button class="btn btn-accent" data-action="scroll-section" data-target="products">Xem ưu đãi</button>
               </div>
             </div>
           </div>
 
           <div class="section-heading">
-            <div class="eyebrow"><i class="fa-solid fa-sparkles"></i> New arrivals</div>
-            <h2 class="section-title">Fresh drops this week.</h2>
-            <p class="section-description">Use this collection to spotlight the latest catalog additions and trend-driven hero products.</p>
+            <div class="eyebrow"><i class="fa-solid fa-sparkles"></i> Hàng mới về</div>
+            <h2 class="section-title">Sản phẩm mới tuần này.</h2>
+            <p class="section-description">Khu vực này làm nổi bật các bổ sung mới nhất trong danh mục và những sản phẩm theo xu hướng.</p>
           </div>
 
           <div class="row g-4">
@@ -924,7 +989,7 @@
             <div class="row g-4">
               <div class="col-12 col-lg-4">
                 <div class="brand-mark mb-3">SPORTX</div>
-                <p>Premium sports commerce experience with responsive UI, cart persistence, and demo-ready admin management.</p>
+                <p>Trải nghiệm mua sắm thể thao cao cấp với giao diện đáp ứng, giỏ hàng được lưu và quản trị sẵn sàng cho demo.</p>
                 <div class="social-row">
                   <a href="#"><i class="fa-brands fa-instagram"></i></a>
                   <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
@@ -933,26 +998,26 @@
                 </div>
               </div>
               <div class="col-12 col-md-6 col-lg-3">
-                <h4>Quick Links</h4>
+                <h4>Liên kết nhanh</h4>
                 <div class="quick-links mt-3">
-                  <a href="#home">Home</a>
-                  <a href="#products">Products</a>
-                  <a href="#categories">Categories</a>
-                  <a href="#new-arrivals">New Arrivals</a>
-                  <a href="#contact">Contact</a>
+                  <a href="#home">Trang chủ</a>
+                  <a href="#products">Sản phẩm</a>
+                  <a href="#categories">Danh mục</a>
+                  <a href="#new-arrivals">Hàng mới về</a>
+                  <a href="#contact">Liên hệ</a>
                 </div>
               </div>
               <div class="col-12 col-md-6 col-lg-5">
-                <h4>Newsletter</h4>
-                <p class="mt-3">Join the SPORTX mailing list for weekly drops, limited sale alerts, and athlete gear guides.</p>
+                <h4>Bản tin</h4>
+                <p class="mt-3">Đăng ký nhận email từ SPORTX để cập nhật sản phẩm mới hằng tuần, thông báo giảm giá giới hạn và cẩm nang trang bị thể thao.</p>
                 <form id="newsletterForm" class="newsletter-row mt-3">
-                  <input class="sportx-input flex-grow-1" type="email" name="newsletterEmail" placeholder="Enter your email" />
-                  <button class="btn btn-accent" type="submit">Subscribe</button>
+                  <input class="sportx-input flex-grow-1" type="email" name="newsletterEmail" placeholder="Nhập email của bạn" />
+                  <button class="btn btn-accent" type="submit">Đăng ký</button>
                 </form>
               </div>
             </div>
             <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
-              <span>© 2026 SPORTX. Crafted for premium sports commerce demos.</span>
+              <span>© 2026 SPORTX. Thiết kế cho các bản demo thương mại thể thao cao cấp.</span>
               <span>HTML5 • CSS3 • JavaScript ES6 • Bootstrap 5 • Font Awesome</span>
             </div>
           </div>
@@ -967,8 +1032,8 @@
         <div class="panel-inner glass-panel">
           <div class="panel-header d-flex align-items-center justify-content-between">
             <div>
-              <div class="eyebrow mb-2"><i class="fa-solid fa-bag-shopping"></i> Shopping cart</div>
-              <h3 class="m-0">${getCartCount()} item(s)</h3>
+              <div class="eyebrow mb-2"><i class="fa-solid fa-bag-shopping"></i> Giỏ hàng</div>
+              <h3 class="m-0">${getCartCount()} sản phẩm</h3>
             </div>
             <button class="close-panel-btn" data-action="close-cart"><i class="fa-solid fa-xmark"></i></button>
           </div>
@@ -981,7 +1046,7 @@
                         <img src="${item.image}" alt="${escapeHtml(item.name)}" />
                         <div>
                           <h4>${escapeHtml(item.name)}</h4>
-                          <div class="product-meta mb-2">${escapeHtml(item.category)} • ${escapeHtml(item.brand)}</div>
+                          <div class="product-meta mb-2">${escapeHtml(translateCategory(item.category))} • ${escapeHtml(item.brand)}</div>
                           <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
                             <div class="qty-stepper">
                               <button data-action="qty-minus" data-id="${item.id}">-</button>
@@ -990,7 +1055,7 @@
                             </div>
                             <strong>${formatCurrency(item.price * item.quantity)}</strong>
                           </div>
-                          <button class="btn btn-link p-0 mt-2 text-danger" data-action="remove-cart-item" data-id="${item.id}">Remove</button>
+                          <button class="btn btn-link p-0 mt-2 text-danger" data-action="remove-cart-item" data-id="${item.id}">Xóa</button>
                         </div>
                       </div>
                     `
@@ -998,16 +1063,16 @@
                   .join('')
               : `
                 <div class="empty-state">
-                  <h3>Your cart is empty</h3>
-                  <p>Add premium performance products to see your live cart summary here.</p>
+                  <h3>Giỏ hàng của bạn đang trống</h3>
+                  <p>Hãy thêm sản phẩm hiệu năng để xem tóm tắt giỏ hàng tại đây.</p>
                 </div>
               `}
           </div>
           <div class="panel-footer">
-            <div class="summary-row"><span>Subtotal</span><strong>${formatCurrency(getCartSubtotal())}</strong></div>
-            <div class="summary-row"><span>Shipping</span><strong>${formatCurrency(getShippingFee())}</strong></div>
-            <div class="summary-row total"><span>Total</span><strong>${formatCurrency(getCartTotal())}</strong></div>
-            <button class="btn btn-accent w-100 mt-3" data-action="checkout">Checkout</button>
+            <div class="summary-row"><span>Tạm tính</span><strong>${formatCurrency(getCartSubtotal())}</strong></div>
+            <div class="summary-row"><span>Vận chuyển</span><strong>${formatCurrency(getShippingFee())}</strong></div>
+            <div class="summary-row total"><span>Tổng cộng</span><strong>${formatCurrency(getCartTotal())}</strong></div>
+            <button class="btn btn-accent w-100 mt-3" data-action="checkout">Thanh toán</button>
           </div>
         </div>
       </aside>
@@ -1025,20 +1090,20 @@
             <div class="auth-main">
               <div class="d-flex justify-content-between align-items-start mb-4">
                 <div>
-                  <div class="eyebrow"><i class="fa-regular fa-user"></i> Account</div>
-                  <h3>Hello, ${escapeHtml(currentUser.name)}</h3>
-                  <p class="auth-side p-0 mb-0">Signed in as ${escapeHtml(currentUser.email)}</p>
+                  <div class="eyebrow"><i class="fa-regular fa-user"></i> Tài khoản</div>
+                  <h3>Xin chào, ${escapeHtml(currentUser.name)}</h3>
+                  <p class="auth-side p-0 mb-0">Đăng nhập với ${escapeHtml(currentUser.email)}</p>
                 </div>
                 <button class="close-panel-btn" data-action="close-auth"><i class="fa-solid fa-xmark"></i></button>
               </div>
               <div class="row g-3 mb-4">
-                <div class="col-md-4"><div class="info-card"><h4>${currentUser.role}</h4><p>Role</p></div></div>
-                <div class="col-md-4"><div class="info-card"><h4>${state.orders.length}</h4><p>Orders tracked</p></div></div>
-                <div class="col-md-4"><div class="info-card"><h4>${state.wishlist.length}</h4><p>Wishlist items</p></div></div>
+                <div class="col-md-4"><div class="info-card"><h4>${translateRole(currentUser.role)}</h4><p>Vai trò</p></div></div>
+                <div class="col-md-4"><div class="info-card"><h4>${state.orders.length}</h4><p>Đơn đã theo dõi</p></div></div>
+                <div class="col-md-4"><div class="info-card"><h4>${state.wishlist.length}</h4><p>Sản phẩm yêu thích</p></div></div>
               </div>
               <div class="d-flex flex-wrap gap-3">
-                ${currentUser.role === 'admin' ? '<button class="btn btn-accent" data-action="open-admin">Open Admin Dashboard</button>' : ''}
-                <button class="btn btn-outline-soft" data-action="logout">Log Out</button>
+                ${currentUser.role === 'admin' ? '<button class="btn btn-accent" data-action="open-admin">Mở trang quản trị</button>' : ''}
+                <button class="btn btn-outline-soft" data-action="logout">Đăng xuất</button>
               </div>
             </div>
           </div>
@@ -1051,42 +1116,42 @@
         <div class="auth-card glass-panel">
           <div class="auth-layout">
             <div class="auth-side">
-              <div class="eyebrow"><i class="fa-solid fa-medal"></i> Member access</div>
-              <h2 class="section-title mb-3">Join the premium athlete club.</h2>
-              <p>Sign in to save your cart, build wishlists, and manage demo-ready store experiences with SPORTX.</p>
+              <div class="eyebrow"><i class="fa-solid fa-medal"></i> Quyền lợi thành viên</div>
+              <h2 class="section-title mb-3">Tham gia câu lạc bộ vận động viên cao cấp.</h2>
+              <p>Đăng nhập để lưu giỏ hàng, tạo danh sách yêu thích và quản lý trải nghiệm cửa hàng SPORTX sẵn sàng cho demo.</p>
               <div class="benefit-list mt-4">
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Persistent shopping cart and wishlist</div>
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Register and forgot-password validation UI</div>
-                <div class="benefit-item"><i class="fa-solid fa-check"></i> Admin dashboard access for seeded users</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Giỏ hàng và danh sách yêu thích được lưu lại</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Giao diện xác thực đăng ký và quên mật khẩu</div>
+                <div class="benefit-item"><i class="fa-solid fa-check"></i> Quyền truy cập quản trị cho tài khoản mẫu</div>
               </div>
               <div class="mt-4 pt-2">
-                <small class="text-uppercase text-secondary">Demo accounts</small>
-                <div class="mt-2">Admin: admin@sportx.com / Admin@123</div>
-                <div>Member: member@sportx.com / Member@123</div>
+                <small class="text-uppercase text-secondary">Tài khoản demo</small>
+                <div class="mt-2">Quản trị: admin@sportx.com / Admin@123</div>
+                <div>Thành viên: member@sportx.com / Member@123</div>
               </div>
             </div>
             <div class="auth-main">
               <div class="d-flex justify-content-between align-items-start mb-4">
                 <div>
-                  <div class="eyebrow"><i class="fa-solid fa-lock"></i> Authentication</div>
-                  <h3 class="mb-1">Secure access UI</h3>
-                  <p class="auth-side p-0 mb-0">Email validation, password strength, and forgot-password experience.</p>
+                  <div class="eyebrow"><i class="fa-solid fa-lock"></i> Xác thực</div>
+                  <h3 class="mb-1">Giao diện truy cập an toàn</h3>
+                  <p class="auth-side p-0 mb-0">Kiểm tra email, độ mạnh mật khẩu và trải nghiệm quên mật khẩu.</p>
                 </div>
                 <button class="close-panel-btn" data-action="close-auth"><i class="fa-solid fa-xmark"></i></button>
               </div>
 
               <div class="auth-tabs">
-                <button class="tab-btn ${state.ui.authView === 'login' ? 'active' : ''}" data-action="switch-auth-view" data-view="login">Login</button>
-                <button class="tab-btn ${state.ui.authView === 'register' ? 'active' : ''}" data-action="switch-auth-view" data-view="register">Register</button>
-                <button class="tab-btn ${state.ui.authView === 'forgot' ? 'active' : ''}" data-action="switch-auth-view" data-view="forgot">Forgot Password</button>
+                <button class="tab-btn ${state.ui.authView === 'login' ? 'active' : ''}" data-action="switch-auth-view" data-view="login">Đăng nhập</button>
+                <button class="tab-btn ${state.ui.authView === 'register' ? 'active' : ''}" data-action="switch-auth-view" data-view="register">Đăng ký</button>
+                <button class="tab-btn ${state.ui.authView === 'forgot' ? 'active' : ''}" data-action="switch-auth-view" data-view="forgot">Quên mật khẩu</button>
               </div>
 
               ${state.ui.authView === 'login'
                 ? `
                   <form id="loginForm">
-                    <input class="sportx-input" type="email" name="email" placeholder="Email address" />
-                    <input class="sportx-input" type="password" name="password" placeholder="Password" />
-                    <button class="btn btn-accent w-100" type="submit">Sign In</button>
+                    <input class="sportx-input" type="email" name="email" placeholder="Địa chỉ email" />
+                    <input class="sportx-input" type="password" name="password" placeholder="Mật khẩu" />
+                    <button class="btn btn-accent w-100" type="submit">Đăng nhập</button>
                   </form>
                 `
                 : ''}
@@ -1094,15 +1159,15 @@
               ${state.ui.authView === 'register'
                 ? `
                   <form id="registerForm">
-                    <input class="sportx-input" type="text" name="name" placeholder="Full name" />
-                    <input class="sportx-input" type="email" name="email" placeholder="Email address" />
-                    <input id="registerPassword" class="sportx-input" type="password" name="password" placeholder="Password" />
+                    <input class="sportx-input" type="text" name="name" placeholder="Họ và tên" />
+                    <input class="sportx-input" type="email" name="email" placeholder="Địa chỉ email" />
+                    <input id="registerPassword" class="sportx-input" type="password" name="password" placeholder="Mật khẩu" />
                     <div>
                       <div class="strength-meter"><span id="passwordStrengthFill" style="width:${passwordStrength.width};background:${passwordStrength.color}"></span></div>
                       <small id="passwordStrengthText" style="color:${passwordStrength.color}">${passwordStrength.label}</small>
                     </div>
-                    <input class="sportx-input" type="password" name="confirmPassword" placeholder="Confirm password" />
-                    <button class="btn btn-accent w-100" type="submit">Create Account</button>
+                    <input class="sportx-input" type="password" name="confirmPassword" placeholder="Xác nhận mật khẩu" />
+                    <button class="btn btn-accent w-100" type="submit">Tạo tài khoản</button>
                   </form>
                 `
                 : ''}
@@ -1110,8 +1175,8 @@
               ${state.ui.authView === 'forgot'
                 ? `
                   <form id="forgotForm">
-                    <input class="sportx-input" type="email" name="email" placeholder="Email address" />
-                    <button class="btn btn-accent w-100" type="submit">Send Reset Link</button>
+                    <input class="sportx-input" type="email" name="email" placeholder="Địa chỉ email" />
+                    <button class="btn btn-accent w-100" type="submit">Gửi liên kết đặt lại</button>
                   </form>
                 `
                 : ''}
@@ -1127,11 +1192,11 @@
       return `
         <div class="center-modal ${state.ui.adminOpen ? 'is-visible' : ''}">
           <div class="admin-card glass-panel p-4 text-center">
-            <h3>Admin access required</h3>
-            <p class="empty-state p-0 border-0 bg-transparent">Sign in with the seeded admin account to manage products, orders, and users.</p>
+            <h3>Cần quyền quản trị</h3>
+            <p class="empty-state p-0 border-0 bg-transparent">Hãy đăng nhập bằng tài khoản quản trị mẫu để quản lý sản phẩm, đơn hàng và người dùng.</p>
             <div class="d-flex justify-content-center gap-3">
-              <button class="btn btn-outline-soft" data-action="close-admin">Close</button>
-              <button class="btn btn-accent" data-action="open-auth" data-view="login">Login as Admin</button>
+              <button class="btn btn-outline-soft" data-action="close-admin">Đóng</button>
+              <button class="btn btn-accent" data-action="open-auth" data-view="login">Đăng nhập quản trị</button>
             </div>
           </div>
         </div>
@@ -1148,25 +1213,25 @@
             <aside class="admin-sidebar">
               <div class="d-flex justify-content-between align-items-center mb-4">
                 <div>
-                  <div class="eyebrow"><i class="fa-solid fa-chart-line"></i> Admin</div>
-                  <h3 class="mb-0">Dashboard</h3>
+                  <div class="eyebrow"><i class="fa-solid fa-chart-line"></i> Quản trị</div>
+                  <h3 class="mb-0">Bảng điều khiển</h3>
                 </div>
                 <button class="close-panel-btn" data-action="close-admin"><i class="fa-solid fa-xmark"></i></button>
               </div>
               <div class="admin-tabs flex-column">
-                <button class="tab-btn ${state.ui.adminView === 'products' ? 'active' : ''}" data-action="switch-admin-view" data-view="products">Products</button>
-                <button class="tab-btn ${state.ui.adminView === 'orders' ? 'active' : ''}" data-action="switch-admin-view" data-view="orders">Orders</button>
-                <button class="tab-btn ${state.ui.adminView === 'users' ? 'active' : ''}" data-action="switch-admin-view" data-view="users">Users</button>
-                <button class="tab-btn ${state.ui.adminView === 'analytics' ? 'active' : ''}" data-action="switch-admin-view" data-view="analytics">Analytics</button>
+                <button class="tab-btn ${state.ui.adminView === 'products' ? 'active' : ''}" data-action="switch-admin-view" data-view="products">Sản phẩm</button>
+                <button class="tab-btn ${state.ui.adminView === 'orders' ? 'active' : ''}" data-action="switch-admin-view" data-view="orders">Đơn hàng</button>
+                <button class="tab-btn ${state.ui.adminView === 'users' ? 'active' : ''}" data-action="switch-admin-view" data-view="users">Người dùng</button>
+                <button class="tab-btn ${state.ui.adminView === 'analytics' ? 'active' : ''}" data-action="switch-admin-view" data-view="analytics">Phân tích</button>
               </div>
-              <div class="mt-4 admin-subtle">Revenue tracked: <strong class="text-white">${formatCurrency(totalRevenue)}</strong></div>
+              <div class="mt-4 admin-subtle">Doanh thu ghi nhận: <strong class="text-white">${formatCurrency(totalRevenue)}</strong></div>
             </aside>
             <section class="admin-content">
               <div class="analytics-grid">
-                <div class="analytics-card"><small>Products</small><h4>${state.products.length}</h4></div>
-                <div class="analytics-card"><small>Orders</small><h4>${state.orders.length}</h4></div>
-                <div class="analytics-card"><small>Users</small><h4>${state.users.length}</h4></div>
-                <div class="analytics-card"><small>Revenue</small><h4>${formatCurrency(totalRevenue)}</h4></div>
+                <div class="analytics-card"><small>Sản phẩm</small><h4>${state.products.length}</h4></div>
+                <div class="analytics-card"><small>Đơn hàng</small><h4>${state.orders.length}</h4></div>
+                <div class="analytics-card"><small>Người dùng</small><h4>${state.users.length}</h4></div>
+                <div class="analytics-card"><small>Doanh thu</small><h4>${formatCurrency(totalRevenue)}</h4></div>
               </div>
 
               ${state.ui.adminView === 'products'
@@ -1174,35 +1239,35 @@
                   <div class="row g-4">
                     <div class="col-lg-5">
                       <div class="info-card">
-                        <h3>${editingProduct ? 'Edit Product' : 'Add Product'}</h3>
-                        <p class="admin-subtle">Create or update premium product cards for the storefront.</p>
+                        <h3>${editingProduct ? 'Chỉnh sửa sản phẩm' : 'Thêm sản phẩm'}</h3>
+                        <p class="admin-subtle">Tạo mới hoặc cập nhật thẻ sản phẩm cho cửa hàng.</p>
                         <form id="productForm" class="admin-form mt-3">
                           <input type="hidden" name="productId" value="${editingProduct ? editingProduct.id : ''}" />
-                          <input class="sportx-input" name="name" placeholder="Product name" value="${escapeHtml(editingProduct?.name || '')}" />
-                          <input class="sportx-input" name="category" placeholder="Category" value="${escapeHtml(editingProduct?.category || '')}" />
-                          <input class="sportx-input" name="brand" placeholder="Brand" value="${escapeHtml(editingProduct?.brand || '')}" />
+                          <input class="sportx-input" name="name" placeholder="Tên sản phẩm" value="${escapeHtml(editingProduct?.name || '')}" />
+                          <input class="sportx-input" name="category" placeholder="Danh mục" value="${escapeHtml(editingProduct?.category || '')}" />
+                          <input class="sportx-input" name="brand" placeholder="Thương hiệu" value="${escapeHtml(editingProduct?.brand || '')}" />
                           <div class="row g-3">
-                            <div class="col-6"><input class="sportx-input" name="price" type="number" step="0.01" placeholder="Price" value="${editingProduct?.price || ''}" /></div>
-                            <div class="col-6"><input class="sportx-input" name="originalPrice" type="number" step="0.01" placeholder="Original price" value="${editingProduct?.originalPrice || ''}" /></div>
-                            <div class="col-6"><input class="sportx-input" name="rating" type="number" step="0.1" min="0" max="5" placeholder="Rating" value="${editingProduct?.rating || ''}" /></div>
-                            <div class="col-6"><input class="sportx-input" name="reviews" type="number" placeholder="Reviews" value="${editingProduct?.reviews || ''}" /></div>
+                            <div class="col-6"><input class="sportx-input" name="price" type="number" step="0.01" placeholder="Giá bán" value="${editingProduct?.price || ''}" /></div>
+                            <div class="col-6"><input class="sportx-input" name="originalPrice" type="number" step="0.01" placeholder="Giá gốc" value="${editingProduct?.originalPrice || ''}" /></div>
+                            <div class="col-6"><input class="sportx-input" name="rating" type="number" step="0.1" min="0" max="5" placeholder="Đánh giá" value="${editingProduct?.rating || ''}" /></div>
+                            <div class="col-6"><input class="sportx-input" name="reviews" type="number" placeholder="Số đánh giá" value="${editingProduct?.reviews || ''}" /></div>
                           </div>
-                          <input class="sportx-input" name="badge" placeholder="Badge" value="${escapeHtml(editingProduct?.badge || '')}" />
-                          <input class="sportx-input" name="image" placeholder="Image URL" value="${escapeHtml(editingProduct?.image || '')}" />
+                          <input class="sportx-input" name="badge" placeholder="Nhãn" value="${escapeHtml(editingProduct?.badge || '')}" />
+                          <input class="sportx-input" name="image" placeholder="URL hình ảnh" value="${escapeHtml(editingProduct?.image || '')}" />
                           <div class="d-flex gap-3 flex-wrap">
-                            <button class="btn btn-accent" type="submit">${editingProduct ? 'Update Product' : 'Add Product'}</button>
-                            <button class="btn btn-outline-soft" type="button" data-action="reset-product-form">Clear</button>
+                            <button class="btn btn-accent" type="submit">${editingProduct ? 'Cập nhật sản phẩm' : 'Thêm sản phẩm'}</button>
+                            <button class="btn btn-outline-soft" type="button" data-action="reset-product-form">Xóa trắng</button>
                           </div>
                         </form>
                       </div>
                     </div>
                     <div class="col-lg-7">
                       <div class="info-card">
-                        <h3>Catalog Management</h3>
+                        <h3>Quản lý danh mục</h3>
                         <div class="data-table-wrap mt-3">
                           <table class="sportx-table">
                             <thead>
-                              <tr><th>Product</th><th>Brand</th><th>Price</th><th>Actions</th></tr>
+                              <tr><th>Sản phẩm</th><th>Thương hiệu</th><th>Giá</th><th>Hành động</th></tr>
                             </thead>
                             <tbody>
                               ${state.products
@@ -1211,14 +1276,14 @@
                                     <tr>
                                       <td>
                                         <strong>${escapeHtml(product.name)}</strong><br />
-                                        <small class="text-secondary">${escapeHtml(product.category)}</small>
+                                        <small class="text-secondary">${escapeHtml(translateCategory(product.category))}</small>
                                       </td>
                                       <td>${escapeHtml(product.brand)}</td>
                                       <td>${formatCurrency(product.price)}</td>
                                       <td>
                                         <div class="table-actions">
-                                          <button class="btn btn-soft btn-sm" data-action="edit-product" data-id="${product.id}">Edit</button>
-                                          <button class="btn btn-outline-soft btn-sm" data-action="delete-product" data-id="${product.id}">Delete</button>
+                                          <button class="btn btn-soft btn-sm" data-action="edit-product" data-id="${product.id}">Sửa</button>
+                                          <button class="btn btn-outline-soft btn-sm" data-action="delete-product" data-id="${product.id}">Xóa</button>
                                         </div>
                                       </td>
                                     </tr>
@@ -1237,11 +1302,11 @@
               ${state.ui.adminView === 'orders'
                 ? `
                   <div class="info-card">
-                    <h3>Order Management</h3>
+                    <h3>Quản lý đơn hàng</h3>
                     <div class="data-table-wrap mt-3">
                       <table class="sportx-table">
                         <thead>
-                          <tr><th>Order ID</th><th>Customer</th><th>Email</th><th>Status</th><th>Total</th><th>Date</th></tr>
+                          <tr><th>Mã đơn hàng</th><th>Khách hàng</th><th>Email</th><th>Trạng thái</th><th>Tổng tiền</th><th>Ngày</th></tr>
                         </thead>
                         <tbody>
                           ${state.orders
@@ -1251,7 +1316,7 @@
                                   <td>${escapeHtml(order.id)}</td>
                                   <td>${escapeHtml(order.customer)}</td>
                                   <td>${escapeHtml(order.email)}</td>
-                                  <td><span class="mini-tag">${escapeHtml(order.status)}</span></td>
+                                  <td><span class="mini-tag">${escapeHtml(translateStatus(order.status))}</span></td>
                                   <td>${formatCurrency(order.total)}</td>
                                   <td>${escapeHtml(order.createdAt)}</td>
                                 </tr>
@@ -1268,11 +1333,11 @@
               ${state.ui.adminView === 'users'
                 ? `
                   <div class="info-card">
-                    <h3>User Management</h3>
+                    <h3>Quản lý người dùng</h3>
                     <div class="data-table-wrap mt-3">
                       <table class="sportx-table">
                         <thead>
-                          <tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th></tr>
+                          <tr><th>Họ tên</th><th>Email</th><th>Vai trò</th><th>Ngày tham gia</th></tr>
                         </thead>
                         <tbody>
                           ${state.users
@@ -1281,7 +1346,7 @@
                                 <tr>
                                   <td>${escapeHtml(user.name)}</td>
                                   <td>${escapeHtml(user.email)}</td>
-                                  <td><span class="mini-tag">${escapeHtml(user.role)}</span></td>
+                                  <td><span class="mini-tag">${escapeHtml(translateRole(user.role))}</span></td>
                                   <td>${escapeHtml(user.joinedAt || '-')}</td>
                                 </tr>
                               `
@@ -1299,14 +1364,14 @@
                   <div class="row g-4">
                     <div class="col-lg-6">
                       <div class="info-card">
-                        <h3>Catalog Insights</h3>
-                        <p class="admin-subtle">Category mix across your current storefront catalog.</p>
+                        <h3>Thống kê danh mục</h3>
+                        <p class="admin-subtle">Cơ cấu danh mục trong cửa hàng hiện tại của bạn.</p>
                         <div class="mt-4 d-grid gap-3">
                           ${getUniqueCategories()
                             .filter((category) => category !== 'All')
                             .map((category) => {
                               const count = state.products.filter((item) => item.category === category).length;
-                              return `<div class="d-flex justify-content-between"><span>${escapeHtml(category)}</span><strong>${count}</strong></div>`;
+                              return `<div class="d-flex justify-content-between"><span>${escapeHtml(translateCategory(category))}</span><strong>${count}</strong></div>`;
                             })
                             .join('')}
                         </div>
@@ -1314,12 +1379,12 @@
                     </div>
                     <div class="col-lg-6">
                       <div class="info-card">
-                        <h3>Engagement Snapshot</h3>
-                        <p class="admin-subtle">Wishlist saves, average order value, and active user count.</p>
+                        <h3>Tổng quan tương tác</h3>
+                        <p class="admin-subtle">Lượt lưu yêu thích, giá trị đơn hàng trung bình và số lượng người dùng hoạt động.</p>
                         <div class="mt-4 d-grid gap-3">
-                          <div class="d-flex justify-content-between"><span>Wishlist saves</span><strong>${state.wishlist.length}</strong></div>
-                          <div class="d-flex justify-content-between"><span>Average order value</span><strong>${formatCurrency(state.orders.length ? totalRevenue / state.orders.length : 0)}</strong></div>
-                          <div class="d-flex justify-content-between"><span>Registered users</span><strong>${state.users.length}</strong></div>
+                          <div class="d-flex justify-content-between"><span>Lượt lưu yêu thích</span><strong>${state.wishlist.length}</strong></div>
+                          <div class="d-flex justify-content-between"><span>Giá trị đơn hàng trung bình</span><strong>${formatCurrency(state.orders.length ? totalRevenue / state.orders.length : 0)}</strong></div>
+                          <div class="d-flex justify-content-between"><span>Người dùng đã đăng ký</span><strong>${state.users.length}</strong></div>
                         </div>
                       </div>
                     </div>
@@ -1366,7 +1431,7 @@
       host.innerHTML = `
         <div class="sportx-preloader" aria-live="polite">
           <div class="sportx-preloader__spinner"></div>
-          <p>Loading SPORTX premium storefront...</p>
+          <p>Đang tải cửa hàng thể thao SPORTX...</p>
         </div>
       `;
       return;
@@ -1470,7 +1535,7 @@
         saveToStorage(STORAGE_KEYS.currentUser, state.currentUser);
         closeOverlays();
         renderApp();
-        addToast('Logged out successfully.', 'info');
+        addToast('Đăng xuất thành công.', 'info');
         break;
       case 'edit-product':
         state.ui.adminView = 'products';

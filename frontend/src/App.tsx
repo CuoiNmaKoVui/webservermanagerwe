@@ -21,7 +21,7 @@ function App() {
     <div id="sportx-app" className="sportx-react-host">
       <div className="sportx-preloader" aria-live="polite">
         <div className="sportx-preloader__spinner"></div>
-        <p>Loading SPORTX premium storefront...</p>
+        <p>Đang tải cửa hàng thể thao SPORTX...</p>
       </div>
     </div>
   );
